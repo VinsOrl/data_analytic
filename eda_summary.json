@@ -1,0 +1,449 @@
+{
+  "quality": {
+    "rows": 2272,
+    "columns": [
+      "country",
+      "continent",
+      "year",
+      "lifeExp",
+      "pop",
+      "gdpPercap",
+      "iso_alpha",
+      "iso_num",
+      "source"
+    ],
+    "countries": 142,
+    "years": [
+      1952,
+      1957,
+      1962,
+      1967,
+      1972,
+      1977,
+      1982,
+      1987,
+      1992,
+      1997,
+      2002,
+      2007,
+      2012,
+      2017,
+      2022,
+      2025
+    ],
+    "continents": {
+      "Africa": 832,
+      "Asia": 528,
+      "Europe": 480,
+      "Americas": 400,
+      "Oceania": 32
+    },
+    "missing_by_column": {
+      "country": 0,
+      "continent": 0,
+      "year": 0,
+      "lifeExp": 0,
+      "pop": 0,
+      "gdpPercap": 19,
+      "iso_alpha": 0,
+      "iso_num": 0,
+      "source": 0
+    },
+    "missing_gdp_by_year": {
+      "2012": 4,
+      "2017": 4,
+      "2022": 5,
+      "2025": 6
+    },
+    "duplicate_country_year": 0,
+    "countries_per_year": [
+      142
+    ],
+    "iso_alpha_unique": 142,
+    "iso_shared": {}
+  },
+  "distributions": {
+    "lifeExp": {
+      "min": 14.232,
+      "q1": 51.309,
+      "median": 64.3755,
+      "mean": 62.191139383802806,
+      "q3": 73.29075,
+      "max": 85.833,
+      "std": 13.22366268144336,
+      "skew": -0.38189538798369155,
+      "iqr_outliers": 1
+    },
+    "pop": {
+      "min": 60011.0,
+      "q1": 3240596.0,
+      "median": 8318106.5,
+      "mean": 34884967.48503521,
+      "q3": 23260773.5,
+      "max": 1417514673.0,
+      "std": 123133921.55809715,
+      "skew": 8.258959832846319,
+      "iqr_outliers": 276
+    },
+    "gdpPercap": {
+      "min": 241.1658765,
+      "q1": 1385.896769,
+      "median": 4160.74,
+      "mean": 8762.425515484021,
+      "q3": 11415.80569,
+      "max": 113523.1329,
+      "std": 11500.080753844262,
+      "skew": 2.7924917892254886,
+      "iqr_outliers": 201
+    },
+    "log_gdp": {
+      "min": 2.382315857795856,
+      "q1": 3.14173088227915,
+      "median": 3.619170578063258,
+      "mean": 3.6124545872459732,
+      "q3": 4.057506567983346,
+      "max": 5.055084367847655,
+      "std": 0.5604351883920453,
+      "skew": 0.06435777212561766,
+      "iqr_outliers": 0
+    },
+    "log_pop": {
+      "min": 4.778230863740991,
+      "q1": 6.51062473722479,
+      "median": 6.920024403641435,
+      "mean": 6.921452607958501,
+      "q3": 7.366624111670475,
+      "max": 9.151527563064029,
+      "std": 0.6996346487809482,
+      "skew": 0.06431109415284977,
+      "iqr_outliers": 50
+    }
+  },
+  "relationships": {
+    "pearson_lifeExp_gdpPercap": 0.6257103167627166,
+    "pearson_lifeExp_log_gdp": 0.8165216939706678,
+    "spearman_lifeExp_gdpPercap": 0.8395855070143461,
+    "pearson_lifeExp_pop": 0.07686607666271411,
+    "pearson_lifeExp_log_pop": 0.203679264736897
+  },
+  "median_by_year": {
+    "1952": {
+      "lifeExp": 45.13549999999999,
+      "gdpPercap": 1968.5283435000001,
+      "pop": 3943953.0
+    },
+    "1957": {
+      "lifeExp": 48.3605,
+      "gdpPercap": 2173.2202915,
+      "pop": 4282942.0
+    },
+    "1962": {
+      "lifeExp": 50.881,
+      "gdpPercap": 2335.4395329999998,
+      "pop": 4686039.5
+    },
+    "1967": {
+      "lifeExp": 53.825,
+      "gdpPercap": 2678.3347405000004,
+      "pop": 5170175.5
+    },
+    "1972": {
+      "lifeExp": 56.53,
+      "gdpPercap": 3339.1294065,
+      "pop": 5877996.5
+    },
+    "1977": {
+      "lifeExp": 59.672,
+      "gdpPercap": 3798.609244,
+      "pop": 6404036.5
+    },
+    "1982": {
+      "lifeExp": 62.441500000000005,
+      "gdpPercap": 4216.2284275,
+      "pop": 7007320.0
+    },
+    "1987": {
+      "lifeExp": 65.834,
+      "gdpPercap": 4280.3003655,
+      "pop": 7774861.5
+    },
+    "1992": {
+      "lifeExp": 67.703,
+      "gdpPercap": 4386.085502,
+      "pop": 8688686.5
+    },
+    "1997": {
+      "lifeExp": 69.394,
+      "gdpPercap": 4781.8254775000005,
+      "pop": 9735063.5
+    },
+    "2002": {
+      "lifeExp": 70.8255,
+      "gdpPercap": 5319.804523999999,
+      "pop": 10372918.5
+    },
+    "2007": {
+      "lifeExp": 71.93549999999999,
+      "gdpPercap": 6124.371108500001,
+      "pop": 10517531.0
+    },
+    "2012": {
+      "lifeExp": 73.2085,
+      "gdpPercap": 7005.71,
+      "pop": 11053999.0
+    },
+    "2017": {
+      "lifeExp": 73.94300000000001,
+      "gdpPercap": 7385.29,
+      "pop": 11921185.5
+    },
+    "2022": {
+      "lifeExp": 73.87450000000001,
+      "gdpPercap": 7647.69,
+      "pop": 14015607.5
+    },
+    "2025": {
+      "lifeExp": 74.638,
+      "gdpPercap": 8012.305,
+      "pop": 15169520.5
+    }
+  },
+  "median_by_continent_2025": {
+    "Africa": {
+      "lifeExp": 61.418,
+      "gdpPercap": 1892.48
+    },
+    "Americas": {
+      "lifeExp": 76.969,
+      "gdpPercap": 10896.725
+    },
+    "Asia": {
+      "lifeExp": 74.46,
+      "gdpPercap": 7650.325
+    },
+    "Europe": {
+      "lifeExp": 81.541,
+      "gdpPercap": 30492.825
+    },
+    "Oceania": {
+      "lifeExp": 83.34299999999999,
+      "gdpPercap": 34326.575
+    }
+  },
+  "median_by_continent_all_years": {
+    "Africa": {
+      "lifeExp": 50.7745,
+      "gdpPercap": 1340.4988785
+    },
+    "Americas": {
+      "lifeExp": 69.71950000000001,
+      "gdpPercap": 6121.0325985
+    },
+    "Asia": {
+      "lifeExp": 65.6765,
+      "gdpPercap": 3674.735572
+    },
+    "Europe": {
+      "lifeExp": 74.1305,
+      "gdpPercap": 15012.51413
+    },
+    "Oceania": {
+      "lifeExp": 76.32499999999999,
+      "gdpPercap": 20263.711525
+    }
+  },
+  "life_change_1952_2025": {
+    "smallest": {
+      "Netherlands": 9.826000000000008,
+      "Norway": 10.631,
+      "Zimbabwe": 10.805999999999997
+    },
+    "largest": {
+      "Indonesia": 36.706,
+      "Saudi Arabia": 37.031000000000006,
+      "Oman": 42.917
+    },
+    "median": 23.065500000000004,
+    "countries_declined": 0
+  },
+  "gdp_ratio_1952_2025": {
+    "smallest": {
+      "Kuwait": 0.26501500688494467,
+      "Congo, Dem. Rep.": 0.5341926840752231,
+      "Haiti": 0.5397782251727355
+    },
+    "largest": {
+      "Reunion": NaN,
+      "Syria": NaN,
+      "Yemen, Rep.": NaN
+    },
+    "median": 3.9252844413285115
+  },
+  "worst_snapshot_life_drops": [
+    {
+      "country": "Central African Republic",
+      "continent": "Africa",
+      "year": 2022,
+      "lifeExp": 14.232,
+      "d_life": -26.414
+    },
+    {
+      "country": "Rwanda",
+      "continent": "Africa",
+      "year": 1992,
+      "lifeExp": 23.599,
+      "d_life": -20.421000000000003
+    },
+    {
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "year": 1997,
+      "lifeExp": 46.809,
+      "d_life": -13.568000000000005
+    },
+    {
+      "country": "Lesotho",
+      "continent": "Africa",
+      "year": 2002,
+      "lifeExp": 44.593,
+      "d_life": -10.964999999999996
+    },
+    {
+      "country": "Swaziland",
+      "continent": "Africa",
+      "year": 2002,
+      "lifeExp": 43.869,
+      "d_life": -10.420000000000002
+    }
+  ],
+  "top_gdp_percap_rows": [
+    {
+      "country": "Kuwait",
+      "year": 1957,
+      "gdpPercap": 113523.1329,
+      "lifeExp": 58.033
+    },
+    {
+      "country": "Kuwait",
+      "year": 1972,
+      "gdpPercap": 109347.867,
+      "lifeExp": 67.712
+    },
+    {
+      "country": "Kuwait",
+      "year": 1952,
+      "gdpPercap": 108382.3529,
+      "lifeExp": 55.565
+    },
+    {
+      "country": "Kuwait",
+      "year": 1962,
+      "gdpPercap": 95458.11176,
+      "lifeExp": 60.47
+    },
+    {
+      "country": "Kuwait",
+      "year": 1967,
+      "gdpPercap": 80894.88326,
+      "lifeExp": 64.624
+    }
+  ],
+  "taiwan": [
+    {
+      "year": 1952,
+      "lifeExp": 58.5,
+      "gdpPercap": 1206.947913,
+      "pop": 8550362
+    },
+    {
+      "year": 1957,
+      "lifeExp": 62.4,
+      "gdpPercap": 1507.86129,
+      "pop": 10164215
+    },
+    {
+      "year": 1962,
+      "lifeExp": 65.2,
+      "gdpPercap": 1822.879028,
+      "pop": 11918938
+    },
+    {
+      "year": 1967,
+      "lifeExp": 67.5,
+      "gdpPercap": 2643.858681,
+      "pop": 13648692
+    },
+    {
+      "year": 1972,
+      "lifeExp": 69.39,
+      "gdpPercap": 4062.523897,
+      "pop": 15226039
+    },
+    {
+      "year": 1977,
+      "lifeExp": 70.59,
+      "gdpPercap": 5596.519826,
+      "pop": 16785196
+    },
+    {
+      "year": 1982,
+      "lifeExp": 72.16,
+      "gdpPercap": 7426.3547739999985,
+      "pop": 18501390
+    },
+    {
+      "year": 1987,
+      "lifeExp": 73.4,
+      "gdpPercap": 11054.56175,
+      "pop": 19757799
+    },
+    {
+      "year": 1992,
+      "lifeExp": 74.26,
+      "gdpPercap": 15215.6579,
+      "pop": 20686918
+    },
+    {
+      "year": 1997,
+      "lifeExp": 75.25,
+      "gdpPercap": 20206.82098,
+      "pop": 21628605
+    },
+    {
+      "year": 2002,
+      "lifeExp": 76.99,
+      "gdpPercap": 23235.42329,
+      "pop": 22454239
+    },
+    {
+      "year": 2007,
+      "lifeExp": 78.4,
+      "gdpPercap": 28718.27684,
+      "pop": 23174294
+    },
+    {
+      "year": 2012,
+      "lifeExp": 79.533,
+      "gdpPercap": 32673.66,
+      "pop": 23515797
+    },
+    {
+      "year": 2017,
+      "lifeExp": 80.415,
+      "gdpPercap": 37140.63,
+      "pop": 23804872
+    },
+    {
+      "year": 2022,
+      "lifeExp": 80.511,
+      "gdpPercap": 46086.4,
+      "pop": 23590487
+    },
+    {
+      "year": 2025,
+      "lifeExp": 81.296,
+      "gdpPercap": 53061.84,
+      "pop": 23280933
+    }
+  ]
+}

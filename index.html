@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Gapminder EDA — Wealth, Health &amp; Population</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.12.2/build/stlite.css" />
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@stlite/browser@1.12.2/build/stlite.js"></script>
+  </head>
+  <body>
+    <!-- Browser-hosted Streamlit (stlite/Pyodide): the same app.py runs
+         client-side, so no websocket tunnel is needed. First load downloads
+         the Python runtime and may take ~30-90s. -->
+    <streamlit-app src="./app.py">
+      <app-file name="data/gapminder.csv" url="./data/gapminder.csv"></app-file>
+      <app-file name="eda_summary.json" url="./eda_summary.json"></app-file>
+      <app-requirements>
+        pandas
+        plotly
+      </app-requirements>
+    </streamlit-app>
+  </body>
+</html>
